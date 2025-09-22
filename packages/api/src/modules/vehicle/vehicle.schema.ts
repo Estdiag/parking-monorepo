@@ -3,8 +3,7 @@ import gql from "graphql-tag";
 export const vehicleTypeDefs = gql`
   type Vehicle {
     id: ID!
-    plate: String!
-    brand: String!
+    plate: String!   
     color: String
   }
 
@@ -14,6 +13,6 @@ export const vehicleTypeDefs = gql`
   }
 
   type Mutation {
-    createVehicle(plate: String!, brand: String!, color: String): Vehicle!
+    createVehicle(plate: String!, color: String): Vehicle!
   }
 `;

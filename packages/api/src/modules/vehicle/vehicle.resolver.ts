@@ -10,8 +10,8 @@ export const vehicleResolvers = {
     },
   },
   Mutation: {
-    createVehicle: async (_: any, { plate, brand, color }: { plate: string; brand: string; color?: string }) => {
-      return await VehicleService.create(plate, brand, color);
+    createVehicle: async (_: any, { plate, color }: { plate: string;  color?: string }) => {
+      return await VehicleService.create(plate, color ?? "");
     },
   },
 };

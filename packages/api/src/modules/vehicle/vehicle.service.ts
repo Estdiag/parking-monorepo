@@ -1,13 +1,12 @@
 type Vehicle = {
   id: string;
-  plate: string;
-  brand: string;
+  plate: string;  
   color?: string;
 };
 
 const vehicles: Vehicle[] = [
-  { id: "1", plate: "ABC123", brand: "Toyota", color: "Rojo" },
-  { id: "2", plate: "XYZ789", brand: "Mazda", color: "Azul" },
+  { id: "1", plate: "ABC123",  color: "Rojo" },
+  { id: "2", plate: "XYZ789", color: "Azul" },
 ];
 
 export const VehicleService = {
@@ -19,11 +18,10 @@ export const VehicleService = {
     return vehicles.find((v) => v.id === id);
   },
 
-  create: async (plate: string, brand: string, color?: string): Promise<Vehicle> => {
+  create: async (plate: string, color?: string): Promise<Vehicle> => {
     const newVehicle: Vehicle = {
       id: (vehicles.length + 1).toString(),
-      plate,
-      brand,
+      plate,     
       color,
     };
     vehicles.push(newVehicle);
